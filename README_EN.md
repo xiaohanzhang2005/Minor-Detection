@@ -855,12 +855,4 @@ The paper behind this project has been accepted to the **AAAI-27** Main Technica
   primaryClass  = {cs.CL},
   url           = {https://arxiv.org/abs/2610.38546}
 }
-
-@misc{minor_detection_github_2026,
-  title        = {Minor Detection: Self-Evolving Minor-User Identification Agent for Anthropomorphic AI Interaction},
-  author       = {Xiaohan Zhang and Yukun Wei and Kaibo Huang and Zhongliang Yang and Linna Zhou},
-  year         = {2026},
-  howpublished = {https://github.com/xiaohanzhang2005/Minor-Detection},
-  note         = {GitHub repository}
-}
 ```

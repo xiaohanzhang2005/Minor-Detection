@@ -9,11 +9,15 @@
 <p><a href="README.md"><strong>简体中文</strong></a> | <a href="README_EN.md"><strong>English</strong></a></p>
 
 <p>
+  <span style="display:inline-block; margin:0 6px;"><a href="https://arxiv.org/abs/2610.38546" style="text-decoration:none;"><img src="https://img.shields.io/badge/arXiv-2610.38546-B31B1B?style=flat-square" alt="arXiv Paper" /></a></span>
+  <span style="display:inline-block; margin:0 6px;"><a href="https://www.bilibili.com/video/BV1MRXYBgEQk/?spm_id_from=333.1387.homepage.video_card.click" style="text-decoration:none;"><img src="https://img.shields.io/badge/Demo-Video-111111?style=flat-square" alt="Demo Video" /></a></span>
+</p>
+
+<p>
   <span style="display:inline-block; margin:0 6px;"><a href="https://huggingface.co/datasets/xiao2005/minor-detection-social-subset" style="text-decoration:none;"><img src="https://img.shields.io/badge/HuggingFace-Social_Subset-0A66C2?style=flat-square" alt="Social Subset" /></a></span>
   <span style="display:inline-block; margin:0 6px;"><a href="https://huggingface.co/datasets/xiao2005/minor-detection-knowledge-subset" style="text-decoration:none;"><img src="https://img.shields.io/badge/HuggingFace-Knowledge_Subset-146356?style=flat-square" alt="Knowledge Subset" /></a></span>
   <span style="display:inline-block; margin:0 6px;"><a href="https://clawhub.ai/xiaohanzhang2005/minor-detection" style="text-decoration:none;"><img src="https://img.shields.io/badge/ClawHub-Minor_Detection_Skill-DB4437?style=flat-square" alt="ClawHub Skill" /></a></span>
   <span style="display:inline-block; margin:0 6px;"><a href="https://skillhub.cn/skills/minor-detection" style="text-decoration:none;"><img src="https://img.shields.io/badge/Skillhub-Minor_Detection_Skill-FF6B35?style=flat-square" alt="Skillhub Skill" /></a></span>
-  <span style="display:inline-block; margin:0 6px;"><a href="https://www.bilibili.com/video/BV1MRXYBgEQk/?spm_id_from=333.1387.homepage.video_card.click" style="text-decoration:none;"><img src="https://img.shields.io/badge/Demo-Video-111111?style=flat-square" alt="Demo Video" /></a></span>
 </p>
 
 <p><strong>Offline self-evolving toolchain × lightweight minor-detection Skill × multi-evidence-chain system</strong></p>
@@ -839,7 +843,19 @@ If classifier credentials are not configured, the runtime will not silently call
 
 ## Citation
 
+The paper behind this project has been accepted to the **AAAI-27** Main Technical Track. Until the official proceedings are online, please cite the arXiv version:
+
 ```bibtex
+@misc{zhang2026implicitminordetectionmultiturn,
+  title         = {Implicit Minor Detection from Multi-Turn Dialogue in High-Risk AI Interactions: A Constrained Self-Evolving LLM Harness},
+  author        = {Xiaohan Zhang and Ying Zhao and Ruilin Guo and Xuanyuan Yu and Kaibo Huang and Yukun Wei and Zhongliang Yang and Linna Zhou},
+  year          = {2026},
+  eprint        = {2610.38546},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2610.38546}
+}
+
 @misc{minor_detection_github_2026,
   title        = {Minor Detection: Self-Evolving Minor-User Identification Agent for Anthropomorphic AI Interaction},
   author       = {Xiaohan Zhang and Yukun Wei and Kaibo Huang and Zhongliang Yang and Linna Zhou},

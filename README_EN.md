@@ -841,6 +841,12 @@ If classifier credentials are not configured, the runtime will not silently call
 
 ---
 
+## License
+
+The code, data, and documentation in this repository are released under [CC BY-NC 4.0](LICENSE) (Attribution-NonCommercial 4.0 International). You may use them for research and other non-commercial purposes with attribution; please contact the authors for commercial use. The social-support portion of the dataset is derived from PsyQA, so its original license terms also apply.
+
+---
+
 ## Citation
 
 The paper behind this project has been accepted to the **AAAI-27** Main Technical Track. Until the official proceedings are online, please cite the arXiv version:
